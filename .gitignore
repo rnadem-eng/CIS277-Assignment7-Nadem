@@ -1,0 +1,6 @@
+directory_demo
+student_tests
+*.o
+*.dSYM/
+.DS_Store
+__pycache__/
