@@ -8,7 +8,7 @@ Robeul Nadem
 
 ### Initial plan
 
-I prepared this plan with help from ChatGPT before implementation.
+I prepared this plan before implementation.
 
 I will use merge sort to divide the records into smaller ranges, sort those ranges, and merge them back together. Empty ranges and ranges with one record will return without changes.
 
